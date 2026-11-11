@@ -160,9 +160,24 @@ TEACHING = """<section>
 <p>Induction training in aviation safety for more than 500 mission personnel. Wrote the e-learning content.</p>
 </section>"""
 
+PRIVACY = """<section>
+<h2>Privacy policy: Ace Second Brain</h2>
+<p class="meta">Last updated 11 November 2026</p>
+<p>Ace Second Brain is a private tool that I built for my own use. It runs on my own computer and has one user, me. It is not offered to anyone else.</p>
+<h3>What it reads</h3>
+<p>With my consent it reads and writes my own Google Drive files, Gmail, Calendar, Tasks and Sheets. It does this only to file my notes, list my deadlines and prepare drafts for me.</p>
+<h3>Where the data goes</h3>
+<p>The data stays on my computer and in my own Google account. It is not sold, shared or passed to any third party. It is not used for advertising.</p>
+<h3>Keeping and deleting</h3>
+<p>Access tokens are stored on my computer only. I can remove the access at any time in my Google Account under Security, Third-party access. Deleting the tokens ends all access.</p>
+<h3>Contact</h3>
+<p><a href="mailto:aaaraafaat@outlook.com">aaaraafaat@outlook.com</a></p>
+</section>"""
+
 if __name__ == "__main__":
     page("index.html", NAME, ABOUT)
     page("publications.html", f"Publications | {NAME}", PUBS)
     page("projects.html", f"Projects | {NAME}", PROJECTS)
     page("teaching.html", f"Teaching | {NAME}", TEACHING)
-    print("built 4 pages")
+    page("privacy.html", f"Privacy policy | {NAME}", PRIVACY)
+    print("built 5 pages")
