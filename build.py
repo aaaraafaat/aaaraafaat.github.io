@@ -49,7 +49,7 @@ def page(file, title, body):
 {body}
 </main>
 </div>
-<footer><div>&copy; 2026 {NAME}. All images on this site show my own work and use synthetic or illustrative data. Nothing here represents the position of any other organisation.</div></footer>
+<footer><div>&copy; 2026 {NAME}. All images on this site show my own work. Some use synthetic or illustrative data, and identifying details are covered. Nothing here represents the position of any other organisation.</div></footer>
 </body>
 </html>
 """
@@ -113,7 +113,7 @@ PUBS = """<section>
 
 PROJECTS = """<section>
 <h2>Projects</h2>
-<p>Training and simulation systems built for the Air Force. All images use synthetic or illustrative data.</p>
+<p>Training and simulation systems built for the Air Force. Some images use synthetic or illustrative data.</p>
 
 <h3>PC-based aviation training device</h3>
 <p class="meta">2024&ndash;2025 &middot; Project lead</p>
