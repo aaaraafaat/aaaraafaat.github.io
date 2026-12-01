@@ -1,7 +1,7 @@
 """Builds the static pages of aaaraafaat.github.io from the content below.
 
 Edit the text here, run `python build.py`, then commit and push.
-Writing rules: short sentences, no dashes as punctuation, nothing about ADT or AceVector yet.
+Writing rules: short sentences, no dashes as punctuation, no project names, no unit or base names.
 """
 from pathlib import Path
 
@@ -58,11 +58,16 @@ def page(file, title, body):
 
 ABOUT = """<section>
 <h2>About me</h2>
-<p>I study machine perception that has to keep working when its input degrades, and autonomous systems that must act safely when it does not.</p>
+<p>As a flying instructor I taught students when to trust the autopilot and when to take control back. I now study the same question for machine vision.</p>
 <p>I flew for seventeen years in the Bangladesh Air Force as a fighter pilot and flying instructor. Much of that time was spent in poor weather, and much of the teaching was about one skill: knowing when a sense has stopped being reliable and changing to one that still is. I now want to build that skill into machines.</p>
 <p>In September 2026 I completed an M.Sc. in Data Science and Machine Learning at State University of Bangladesh with a CGPA of 4.00 out of 4.00. My thesis tested whether a free, training-free fog score can warn an object detector that an image is hard. On real fog it cannot be trusted in one direction, and the paper reports that negative result in full.</p>
 <p>I also served as a United Nations aviation safety officer in Darfur and taught Air Law and Airmanship as adjunct university faculty. Today I manage simulation and training-technology projects for the Air Force.</p>
 <p>I am looking for a PhD position starting in Fall 2027 in robust perception, uncertainty and safe autonomy, with aerial robots as the first test case.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>I am happy to hear about PhD positions and about work in safe autonomy. Write to <a href="mailto:aaaraafaat@outlook.com">aaaraafaat@outlook.com</a>.</p>
 </section>
 
 <section>
@@ -83,7 +88,7 @@ ABOUT = """<section>
 <li><span class="d">2026</span><span>Released the thesis <a href="https://github.com/aaaraafaat/perception-difficulty-dve">code and figures</a>.</span></li>
 <li><span class="d">2024&ndash;25</span><span>Led a PC-based aviation training device project, from hardware selection to fielded use.</span></li>
 <li><span class="d">2023</span><span>Postgraduate Diploma in Aviation Instruction, Bangladesh University of Professionals.</span></li>
-<li><span class="d">2016</span><span>Staff Officer, Aviation Safety, United Nations mission in Darfur (UNAMID).</span></li>
+<li><span class="d">2016</span><span>Aviation Safety Officer, United Nations mission in Darfur (UNAMID).</span></li>
 </ul>
 </section>"""
 
@@ -121,32 +126,27 @@ PROJECTS = """<section>
 <p>A training device built from commercial hardware on Prepar3D and MSFS with a custom fixed-wing model, for ab-initio and part-task training. I researched and bought the hardware, designed the layout and took it to fielded use.</p>
 
 <h3>Flying operations scheduling and progress monitoring</h3>
-<p class="meta">2025&ndash;2026</p>
+<p class="meta">2023&ndash;2026</p>
 <div class="shots"><img src="images/ops-01.png" alt="Schedule builder" loading="lazy"><img src="images/ops-02.png" alt="Progress monitor" loading="lazy"><img src="images/ops-03.png" alt="Syllabus tracking" loading="lazy"></div>
-<p>A rule-based web app that builds daily flying schedules against aircraft, instructor and trainee limits, and tracks each trainee through the syllabus.</p>
-
-<h3>Wargame planning platform</h3>
-<p class="meta">2026 &middot; Built with AI-assisted development</p>
-<div class="shots"><img src="images/wargame-planner-01.png" alt="Mission type selection" loading="lazy"><img src="images/wargame-planner-02.png" alt="Target, weapon and squadron tasking panel" loading="lazy"></div>
-<p>A web application for planning air missions in an exercise. Weapon and effect options are ranked by the number of aircraft each would cost. Aircraft to task are computed from squadron serviceability, assurance level and expected losses.</p>
+<p>It began as a spreadsheet tracker. Now it is a rule-based web app that builds daily flying schedules against aircraft, instructor and trainee limits, and tracks each trainee through the syllabus.</p>
 
 <h3>Flight planning tool</h3>
-<p class="meta">2019 &middot; Project manager and UI designer</p>
-<div class="shots"><img src="images/mission-planner.png" alt="Mission route and navigation chart output" loading="lazy"></div>
-<p>Google Maps API with layered custom charts, for preparing mission routes and navigation charts.</p>
+<p class="meta">2020 &middot; Team member</p>
+<div class="shots"><img src="images/mission-planner.png" alt="Route and navigation chart output" loading="lazy"></div>
+<p>Google Maps API with layered custom charts, for preparing routes and navigation charts.</p>
 
-<h3>VR combat simulator</h3>
+<h3>VR part-task trainer</h3>
 <p class="meta">2018</p>
-<div class="shots"><img src="images/vr-01.png" alt="VR simulator rig" loading="lazy"><img src="images/vr-02.png" alt="VR simulator in use" loading="lazy"></div>
-<p>Delivered the concept for a VR part-task trainer, and later advised on the build of a VR-based training device for combat training.</p>
+<div class="shots"><img src="images/vr-01.png" alt="VR trainer rig" loading="lazy"><img src="images/vr-02.png" alt="VR trainer in use" loading="lazy"></div>
+<p>Delivered the concept for a VR part-task trainer, and later advised on the build of a VR-based training device.</p>
 </section>"""
 
 TEACHING = """<section>
 <h2>Teaching</h2>
 
 <h3>Flying instructor</h3>
-<p class="meta">Flying Instructors' School and BAF Academy &middot; 2021&ndash;2025</p>
-<p>In-flight and ground instruction for 65 cadet pilots and 26 instructor pilots, with assessments, check rides and technical briefings. Lectured Air Law and Instructional Technique to the 64th Flying Instructors' Course.</p>
+<p class="meta">Bangladesh Air Force &middot; 2021&ndash;2025</p>
+<p>In-flight and ground instruction for 65 cadet pilots and 25 instructor pilots, with assessments, check rides and technical briefings. Lectured Air Law and Instructional Technique to a course for new flying instructors.</p>
 
 <h3>Adjunct faculty</h3>
 <p class="meta">2023&ndash;2025</p>
