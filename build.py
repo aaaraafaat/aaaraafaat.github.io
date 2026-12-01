@@ -1,7 +1,7 @@
 """Builds the static pages of aaaraafaat.github.io from the content below.
 
 Edit the text here, run `python build.py`, then commit and push.
-Writing rules: short sentences, no dashes as punctuation, no project names, no unit or base names.
+Writing rules: short sentences, no dashes as punctuation, nothing about ADT or AceVector yet.
 """
 from pathlib import Path
 
@@ -130,22 +130,28 @@ PROJECTS = """<section>
 <div class="shots"><img src="images/ops-01.png" alt="Schedule builder" loading="lazy"><img src="images/ops-02.png" alt="Progress monitor" loading="lazy"><img src="images/ops-03.png" alt="Syllabus tracking" loading="lazy"></div>
 <p>It began as a spreadsheet tracker. Now it is a rule-based web app that builds daily flying schedules against aircraft, instructor and trainee limits, and tracks each trainee through the syllabus.</p>
 
+<h3>Wargame planning platform</h3>
+<p class="meta">2026 &middot; Built with AI-assisted development</p>
+<div class="shots"><img src="images/wargame-planner-01.png" alt="Mission type selection" loading="lazy"><img src="images/wargame-planner-02.png" alt="Target, weapon and squadron tasking panel" loading="lazy"></div>
+<p>A web application for planning air missions in an exercise. Weapon and effect options are ranked by the number of aircraft each would cost. Aircraft to task are computed from squadron serviceability, assurance level and expected losses.</p>
+
 <h3>Flight planning tool</h3>
 <p class="meta">2020 &middot; Team member</p>
-<p>Google Maps API with layered custom charts, for preparing routes and navigation charts. The chart is not shown here, because it starts from a real airfield.</p>
+<div class="shots"><img src="images/mission-planner.png" alt="Mission route and navigation chart output" loading="lazy"></div>
+<p>Google Maps API with layered custom charts, for preparing mission routes and navigation charts.</p>
 
-<h3>VR part-task trainer</h3>
+<h3>VR combat simulator</h3>
 <p class="meta">2018</p>
-<div class="shots"><img src="images/vr-01.png" alt="VR trainer rig" loading="lazy"><img src="images/vr-02.png" alt="VR trainer in use" loading="lazy"></div>
-<p>Delivered the concept for a VR part-task trainer, and later advised on the build of a VR-based training device.</p>
+<div class="shots"><img src="images/vr-01.png" alt="VR simulator rig" loading="lazy"><img src="images/vr-02.png" alt="VR simulator in use" loading="lazy"></div>
+<p>Delivered the concept for a VR part-task trainer, and later advised on the build of a VR-based training device for combat training.</p>
 </section>"""
 
 TEACHING = """<section>
 <h2>Teaching</h2>
 
 <h3>Flying instructor</h3>
-<p class="meta">Bangladesh Air Force &middot; 2021&ndash;2025</p>
-<p>In-flight and ground instruction for 65 cadet pilots and 25 instructor pilots, with assessments, check rides and technical briefings. Lectured Air Law and Instructional Technique to a course for new flying instructors.</p>
+<p class="meta">Flying Instructors' School and BAF Academy &middot; 2021&ndash;2025</p>
+<p>In-flight and ground instruction for 65 cadet pilots and 25 instructor pilots, with assessments, check rides and technical briefings. Lectured Air Law and Instructional Technique to the 64th Flying Instructors' Course.</p>
 
 <h3>Adjunct faculty</h3>
 <p class="meta">2023&ndash;2025</p>
